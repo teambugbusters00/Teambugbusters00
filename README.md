@@ -1,3 +1,5 @@
+# Vijay Ramdev | AI/ML Research & Software Engineering
+
 ![Vijay Ramdev — GitHub profile](./assets/hero.png)
 
 <p align="center">
@@ -5,6 +7,8 @@
 </p>
 
 <p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a></p>
+
+Vijay Ramdev (Vijay R.) is a B.Tech AI/ML student and independent developer from Jodhpur, India, building reproducible large language model (LLM) research, retrieval-augmented generation (RAG), machine learning evaluation, AI agents, voice AI, and full-stack software. Explore the research benchmarks, source code, and engineering projects below.
 
 <p align="center">
   <a href="https://github.com/teambugbusters00"><img src="./assets/social-github.svg" alt="GitHub" height="29" /></a>
@@ -14,7 +18,7 @@
   <a href="https://medium.com/@Vijay-ramdev-18564f352aa6e"><img src="./assets/social-medium.svg" alt="Medium" height="29" /></a>
 </p>
 
-## Research portfolio
+## AI/ML research portfolio & open-source projects
 
 <p align="center">
   <a href="https://drive.google.com/file/d/19vZ47WgtnTYg9jZYY3JKXcF_jAE3E8hH/view?usp=drivesdk"><img src="./assets/research-cv-button.svg" alt="Research CV" width="152" /></a>
@@ -70,7 +74,7 @@ Founder of [KLYRO Labs](https://klyrolabs.in), a technology agency focused on AI
 
 ![Engineering toolbox](./assets/stack.png)
 
-## Tech stack
+## Software engineering & AI technology stack
 
 | Area | Technologies |
 | :--- | :--- |
@@ -85,7 +89,7 @@ Founder of [KLYRO Labs](https://klyrolabs.in), a technology agency focused on AI
 
 ![Identity dashboard](./assets/id-dashboard.png)
 
-## GitHub overview & activity
+## GitHub contributions & engineering activity
 
 My GitHub activity, language distribution and repository rankings are generated from GitHub data and stored directly in this repository. The [refresh workflow](https://github.com/teambugbusters00/Teambugbusters00/actions/workflows/profile.yml) runs hourly, with the last successful images retained if a refresh fails.
 
