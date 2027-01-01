@@ -13,7 +13,7 @@ Vijay Ramdev (Vijay R.) is a B.Tech AI/ML student and independent developer from
 <p align="center">
   <a href="https://github.com/teambugbusters00"><img src="./assets/social-github.svg" alt="GitHub" height="29" /></a>
   <a href="https://www.linkedin.com/in/vijay----ramdev/"><img src="./assets/social-linkedin.svg" alt="LinkedIn" height="29" /></a>
-  <a href="https://www.instagram.com/vijay.jangid__"><img src="./assets/social-instagram.svg" alt="Instagram" height="29" /></a>
+  <a href="https://www.instagram.com/unknoww.n.n"><img src="./assets/social-instagram.svg" alt="Instagram" height="29" /></a>
   <a href="https://x.com/_x__yh_"><img src="./assets/social-x.svg" alt="X" height="29" /></a>
   <a href="https://medium.com/@Vijay-ramdev-18564f352aa6e"><img src="./assets/social-medium.svg" alt="Medium" height="29" /></a>
 </p>
@@ -124,7 +124,7 @@ For the latest native activity and achievements, visit my [GitHub profile](https
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/vijay----ramdev/) ·
-[Instagram](https://www.instagram.com/vijay.jangid__) ·
+[Instagram](https://www.instagram.com/unknoww.n.n) ·
 [X](https://x.com/_x__yh_) ·
 [Medium](https://medium.com/@Vijay-ramdev-18564f352aa6e) ·
 [Email](mailto:jopingvijay47@gmail.com)
