@@ -28,6 +28,7 @@ jobs:
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, tested revision
         with:
           fetch-depth: 0
+          ref: main
 
       - name: Generate self-hosted profile cards
         uses: seijikohara/profile-cards-action@f8ed82a9e2cac81cd060adbf6e30a8b01bc7e3b2 # v1, tested revision
@@ -116,7 +117,13 @@ jobs:
             echo "No profile asset changes."
           else
             git commit -m "chore(profile): refresh self-hosted assets [skip ci]"
+            base=$(git rev-parse HEAD^)
             git fetch origin main
-            git rebase origin/main
+            if ! git diff --quiet "$base" origin/main -- .github/workflows/profile.yml README.md 'assets/*.svg' assets/profile.jpg; then
+              echo "New source changes arrived; leave generated assets to the next run."
+              exit 0
+            fi
+            # Only the generated asset commit is rebased. Preserve fresh output when a prior generation conflicts.
+            git rebase -X theirs origin/main
             git push origin HEAD:main
           fi
