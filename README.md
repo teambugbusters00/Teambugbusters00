@@ -14,7 +14,7 @@
 
 ## Research portfolio
 
-[![Research CV](./assets/research-cv-button.svg)](https://drive.google.com/file/d/15BRYAnJ1oaKhhp3gqgR-0vUNQWGzAE6e/view?usp=drivesdk) [![SDE CV](./assets/sde-cv-button.svg)](https://drive.google.com/file/d/1UC7nLNBvXUw9tvyhVwwo3sRFYnbpMplY/view?usp=drivesdk)
+[![Research CV](./assets/research-cv-button.svg)](https://drive.google.com/file/d/19vZ47WgtnTYg9jZYY3JKXcF_jAE3E8hH/view?usp=drivesdk) [![SDE CV](./assets/sde-cv-button.svg)](https://drive.google.com/file/d/1UC7nLNBvXUw9tvyhVwwo3sRFYnbpMplY/view?usp=drivesdk)
 
 Independent research, reproducible experiments and applied engineering prototypes. Results below describe the stated evaluation scope, not production performance or an affiliation with external research teams.
 
