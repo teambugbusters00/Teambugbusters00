@@ -3,22 +3,34 @@ name: Refresh Profile Cards
 on:
   push:
     branches: [main]
+    paths:
+      - ".github/workflows/profile.yml"
+      - "README.md"
+      - "assets/*.svg"
+      - "assets/profile.jpg"
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
 jobs:
   profile:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, tested revision
+        with:
+          fetch-depth: 0
 
       - name: Generate self-hosted profile cards
-        uses: seijikohara/profile-cards-action@v1
+        uses: seijikohara/profile-cards-action@f8ed82a9e2cac81cd060adbf6e30a8b01bc7e3b2 # v1, tested revision
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: ${{ github.repository_owner }}
@@ -51,13 +63,21 @@ jobs:
       - name: Convert cards to PNG for GitHub mobile compatibility
         run: |
           sudo apt-get update
-          sudo apt-get install -y librsvg2-bin
+          sudo apt-get install -y librsvg2-bin imagemagick
           for f in profile/contributions.dark.svg profile/repositories.dark.svg profile/overview.dark.svg profile/languages.dark.svg; do
             rsvg-convert -f png -o "${f%.svg}.png" "$f"
           done
+          for f in assets/hero.svg assets/about-life.svg assets/stack.svg assets/id-dashboard.svg assets/connect.svg; do
+            rsvg-convert -f png -o "${f%.svg}.png" "$f"
+          done
+          if command -v magick >/dev/null; then
+            magick assets/profile.jpg -auto-orient -resize '640x640>' -strip -quality 87 assets/profile-web.jpg
+          else
+            convert assets/profile.jpg -auto-orient -resize '640x640>' -strip -quality 87 assets/profile-web.jpg
+          fi
 
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3, tested revision
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
@@ -71,17 +91,30 @@ jobs:
           test -s profile/overview.dark.png
           test -s profile/languages.dark.png
           test -s profile/github-snake-dark.svg
+          python - <<'PY'
+          from pathlib import Path
+          import struct
+          for p in [*Path("profile").glob("*.png"), *(Path("assets") / (n + ".png") for n in ("hero", "about-life", "stack", "id-dashboard", "connect"))]:
+              with p.open("rb") as f:
+                  header = f.read(24)
+              assert header[:8] == b"\x89PNG\r\n\x1a\n", p
+              width, height = struct.unpack(">II", header[16:24])
+              assert width >= 100 and height >= 50, (p, width, height)
+              print(f"{p}: {width}x{height}, {p.stat().st_size} bytes")
+          p = Path("assets/profile-web.jpg")
+          assert p.stat().st_size > 1024 and p.read_bytes()[:2] == b"\xff\xd8"
+          PY
 
       - name: Commit generated profile assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch origin main
-          git rebase origin/main
-          git add profile/
+          git add profile/ assets/hero.png assets/about-life.png assets/stack.png assets/id-dashboard.png assets/connect.png assets/profile-web.jpg
           if git diff --cached --quiet; then
             echo "No profile asset changes."
           else
             git commit -m "chore(profile): refresh self-hosted assets [skip ci]"
+            git fetch origin main
+            git rebase origin/main
             git push origin HEAD:main
           fi
