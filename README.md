@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/teambugbusters00"><b>GitHub</b></a> ·
-  <a href="https://linkedin.com/in/vijay----jangid"><b>LinkedIn</b></a> ·
+  <a href="https://www.linkedin.com/in/vijay----ramdev/"><b>LinkedIn</b></a> ·
   <a href="https://www.instagram.com/vijay.jangid__"><b>Instagram</b></a> ·
   <a href="https://x.com/_x__yh_"><b>X</b></a> ·
   <a href="https://medium.com/@Vijay-ramdev-18564f352aa6e"><b>Medium</b></a>
@@ -77,7 +77,7 @@ For the latest native activity and achievements, visit my [GitHub profile](https
 
 ## Connect
 
-[LinkedIn](https://linkedin.com/in/vijay----jangid) ·
+[LinkedIn](https://www.linkedin.com/in/vijay----ramdev/) ·
 [Instagram](https://www.instagram.com/vijay.jangid__) ·
 [X](https://x.com/_x__yh_) ·
 [Medium](https://medium.com/@Vijay-ramdev-18564f352aa6e) ·
