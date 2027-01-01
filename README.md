@@ -3,7 +3,7 @@
 ![Vijay Ramdev — GitHub profile](./assets/hero.png)
 
 <p align="center">
-  <img src="./assets/profile-framed.svg" alt="Vijay Ramdev" width="260" />
+  <img src="./assets/profile-framed.png" alt="Vijay Ramdev" width="260" />
 </p>
 
 <p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a></p>
