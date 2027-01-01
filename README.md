@@ -6,7 +6,7 @@
   <img src="./assets/profile-framed.png" alt="Vijay Ramdev" width="260" />
 </p>
 
-<p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a></p>
+<p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a> · <a href="https://teambugbusters00.github.io/"><b>Research Portfolio ↗</b></a></p>
 
 Vijay Ramdev (Vijay R.) is a B.Tech AI/ML student and independent developer from Jodhpur, India, building reproducible large language model (LLM) research, retrieval-augmented generation (RAG), machine learning evaluation, AI agents, voice AI, and full-stack software. Explore the research benchmarks, source code, and engineering projects below.
 
