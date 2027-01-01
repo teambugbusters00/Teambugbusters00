@@ -1,20 +1,25 @@
 ![Vijay Ramdev — GitHub profile](./assets/hero.png)
 
 <p align="center">
-  <img src="./assets/profile-web.jpg" alt="Vijay Ramdev" width="220" />
+  <img src="./assets/profile-framed.svg" alt="Vijay Ramdev" width="260" />
 </p>
 
+<p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a></p>
+
 <p align="center">
-  <a href="https://github.com/teambugbusters00"><b>GitHub</b></a> ·
-  <a href="https://www.linkedin.com/in/vijay----ramdev/"><b>LinkedIn</b></a> ·
-  <a href="https://www.instagram.com/vijay.jangid__"><b>Instagram</b></a> ·
-  <a href="https://x.com/_x__yh_"><b>X</b></a> ·
-  <a href="https://medium.com/@Vijay-ramdev-18564f352aa6e"><b>Medium</b></a>
+  <a href="https://github.com/teambugbusters00"><img src="./assets/social-github.svg" alt="GitHub" height="29" /></a>
+  <a href="https://www.linkedin.com/in/vijay----ramdev/"><img src="./assets/social-linkedin.svg" alt="LinkedIn" height="29" /></a>
+  <a href="https://www.instagram.com/vijay.jangid__"><img src="./assets/social-instagram.svg" alt="Instagram" height="29" /></a>
+  <a href="https://x.com/_x__yh_"><img src="./assets/social-x.svg" alt="X" height="29" /></a>
+  <a href="https://medium.com/@Vijay-ramdev-18564f352aa6e"><img src="./assets/social-medium.svg" alt="Medium" height="29" /></a>
 </p>
 
 ## Research portfolio
 
-[![Research CV](./assets/research-cv-button.svg)](https://drive.google.com/file/d/19vZ47WgtnTYg9jZYY3JKXcF_jAE3E8hH/view?usp=drivesdk) [![SDE CV](./assets/sde-cv-button.svg)](https://drive.google.com/file/d/1UC7nLNBvXUw9tvyhVwwo3sRFYnbpMplY/view?usp=drivesdk)
+<p align="center">
+  <a href="https://drive.google.com/file/d/19vZ47WgtnTYg9jZYY3JKXcF_jAE3E8hH/view?usp=drivesdk"><img src="./assets/research-cv-button.svg" alt="Research CV" width="152" /></a>
+  <a href="https://drive.google.com/file/d/1UC7nLNBvXUw9tvyhVwwo3sRFYnbpMplY/view?usp=drivesdk"><img src="./assets/sde-cv-button.svg" alt="SDE CV" width="152" /></a>
+</p>
 
 Independent research, reproducible experiments and applied engineering prototypes. Results below describe the stated evaluation scope, not production performance or an affiliation with external research teams.
 
