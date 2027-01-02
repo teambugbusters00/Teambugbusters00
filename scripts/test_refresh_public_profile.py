@@ -31,6 +31,12 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual([r[1] for r in rows], [future["full_name"]])
         self.assertTrue(rows[0][2].startswith("README: "))
 
+    def test_product_benchmark_mentions_not_research(self):
+        product = repo("voice-screen-app")
+        product_readme = "Voice screen product for daily use.\n## Install\n" + ("Installation documentation. " * 100)
+        product_readme += "\n## Performance\nThe model benchmark measures latency and median results for all providers.\n"
+        self.assertEqual(p.public_research([product], set(), {product["full_name"]: product_readme}), [])
+
     def test_private_fork_archived_sensitive_excluded(self):
         repos = [repo("Astra-research"), repo("client-evaluation"),
                  repo("hidden-research", private=True), repo("fork-benchmark", fork=True),

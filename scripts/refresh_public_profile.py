@@ -26,6 +26,8 @@ OPT_IN_TOPICS = {"research-portfolio", "public-research", "research-project"}
 METHOD = re.compile(r"\b(?:methodology|method|model|algorithm|baseline|ablation|training|retrieval|ranker|classifier|regression|mutation testing|fine.tun(?:ing|ed))\b", re.I)
 EVIDENCE = re.compile(r"\b(?:dataset|evaluation|benchmark|test set|validation|experiment|results|metrics|accuracy|f1|recall|precision|replicat(?:e|ion)|held.out)\b", re.I)
 STRONG = re.compile(r"\b(?:benchmark|research|ablation|experiment|held.out|test set|evaluation protocol|reproducible)\b", re.I)
+SPECIFIC_EVIDENCE = re.compile(r"\b(?:dataset|test set|held.out|ablation|train.test|precision|recall|macro.f1|controlled experiment|evaluation protocol|reproducible evaluation)\b", re.I)
+RESEARCH_SECTION = re.compile(r"^\s*#{1,4}\s+(?:methods?|methodology|experimental setup|datasets?|evaluation|model evaluation|results|benchmarks?|ablation)\b", re.I | re.M)
 EVENT_LABELS = {
     "PullRequestEvent": "Pull request", "PullRequestReviewEvent": "Pull request review",
     "PullRequestReviewCommentEvent": "Pull request review comment",
@@ -176,9 +178,15 @@ def concrete_research(readme, description, strong_metadata):
     # Require methods, evidence and a concrete research signal; ordinary
     # software tests and marketing language alone do not classify as research.
     text = (readme or "") + "\n" + (description or "")
+    # A product README can mention benchmarked latency without being a
+    # research project. Require early/metadata research framing OR a dedicated
+    # research section with dataset/held-out/evaluation-specific evidence.
+    scope = bool(strong_metadata or RESEARCH_DESC.search(description or "")
+                 or STRONG.search((readme or "")[:1500]))
+    rigor = bool(SPECIFIC_EVIDENCE.search(text) and RESEARCH_SECTION.search(readme or ""))
     return bool(not re.search(r'\b(?:confidential|not for public|private project|proprietary client)\b', text, re.I)
-                and METHOD.search(text) and EVIDENCE.search(text)
-                and (strong_metadata or STRONG.search(text)))
+                and METHOD.search(text) and EVIDENCE.search(text) and STRONG.search(text)
+                and (scope or rigor))
 
 
 def readme_excerpt(readme):

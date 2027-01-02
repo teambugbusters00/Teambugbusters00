@@ -134,7 +134,6 @@ No manual tagging is required. The optional `research-portfolio` topic provides 
 | 30 Dec 2026 | [po-stateguard](https://github.com/teambugbusters00/po-stateguard) | Version-aware procurement confirmation guard with replay evaluation, atomic simulated commits and audit traces. |
 | 29 Dec 2026 | [Tensor-grade-ml-eval](https://github.com/teambugbusters00/Tensor-grade-ml-eval) | independent research work benchmark for ml code evaluation compareing basic and randomized and property based test to catch flawed ml... |
 | 29 Dec 2026 | [IIT-K-EXPLORAATION-LAB-ASSINMENT-](https://github.com/teambugbusters00/IIT-K-EXPLORAATION-LAB-ASSINMENT-) | IIT K LAB ASSIGNMENT |
-| 28 Dec 2026 | [kARA-AI](https://github.com/teambugbusters00/kARA-AI) | README: kARA AI is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI,... |
 | 23 Dec 2026 | [veseel-vison-internship-project-repo](https://github.com/teambugbusters00/veseel-vison-internship-project-repo) | Curated research |
 | 22 Dec 2026 | [state-aware-agent-reliability-harness](https://github.com/teambugbusters00/state-aware-agent-reliability-harness) | Independent research prototype: frozen-state replay, typed tool validation, bounded retries and failure-taxonomy benchmarking for... |
 | 22 Dec 2026 | [lms-code-quality-and-query-triage](https://github.com/teambugbusters00/lms-code-quality-and-query-triage) | Personal ML project: code-quality prediction and confidence-aware student query triage, with reproducible evaluations and FastAPI. |
