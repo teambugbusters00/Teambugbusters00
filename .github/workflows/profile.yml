@@ -8,8 +8,10 @@ on:
       - "README.md"
       - "assets/*.svg"
       - "assets/profile.jpg"
+      - "scripts/**"
   schedule:
-    - cron: "17 * * * *"
+    # 00:00 IST = 18:30 UTC on the preceding date.
+    - cron: "30 18 * * *"
   workflow_dispatch:
 
 permissions:
@@ -22,13 +24,16 @@ concurrency:
 jobs:
   profile:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, tested revision
         with:
           fetch-depth: 0
           ref: main
+
+      - name: Test public research and activity discovery
+        run: python3 -m unittest discover -s scripts -p "test_*.py"
 
       - name: Generate self-hosted profile cards
         uses: seijikohara/profile-cards-action@f8ed82a9e2cac81cd060adbf6e30a8b01bc7e3b2 # v1, tested revision
@@ -39,6 +44,11 @@ jobs:
           output-dir: profile
           themes: dark
           commit: false
+
+      - name: Refresh public research and recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/refresh_public_profile.py
 
       - name: Make generated SVGs static
         run: |
@@ -115,14 +125,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/ assets/hero.png assets/about-life.png assets/stack.png assets/id-dashboard.png assets/connect.png assets/profile-web.jpg assets/profile-framed.png assets/hero-current.png assets/profile-framed-current.png
+          git add README.md profile/ assets/hero.png assets/about-life.png assets/stack.png assets/id-dashboard.png assets/connect.png assets/profile-web.jpg assets/profile-framed.png assets/hero-current.png assets/profile-framed-current.png
           if git diff --cached --quiet; then
             echo "No profile asset changes."
           else
             git commit -m "chore(profile): refresh self-hosted assets [skip ci]"
             base=$(git rev-parse HEAD^)
             git fetch origin main
-            if ! git diff --quiet "$base" origin/main -- .github/workflows/profile.yml README.md 'assets/*.svg' assets/profile.jpg; then
+            if ! git diff --quiet "$base" origin/main -- .github/workflows/profile.yml README.md 'assets/*.svg' assets/profile.jpg scripts/; then
               echo "New source changes arrived; leave generated assets to the next run."
               exit 0
             fi

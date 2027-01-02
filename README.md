@@ -91,9 +91,17 @@ Founder of [KLYRO Labs](https://klyrolabs.in), a technology agency focused on AI
 
 ## GitHub contributions & engineering activity
 
-My GitHub activity, language distribution and repository rankings are generated from GitHub data and stored directly in this repository. The [refresh workflow](https://github.com/teambugbusters00/Teambugbusters00/actions/workflows/profile.yml) runs hourly, with the last successful images retained if a refresh fails.
+My GitHub activity, language distribution and repository rankings are generated from GitHub data and stored directly in this repository. The [refresh workflow](https://github.com/teambugbusters00/Teambugbusters00/actions/workflows/profile.yml) runs every night at 00:00 IST (18:30 UTC), on profile source changes, and on manual demand. GitHub schedules are best effort; the last successful snapshot is retained if a refresh fails.
 
 [![GitHub overview: contributions, stars and followers](./profile/overview.dark.png)](https://github.com/teambugbusters00)
+
+<!-- AUTO:PUBLIC-ACTIVITY:START -->
+The first public activity snapshot will appear after a successful GitHub Actions refresh.
+<!-- AUTO:PUBLIC-ACTIVITY:END -->
+
+<!-- AUTO:PUBLIC-RESEARCH:START -->
+The first automated public research discovery will appear after a successful refresh.
+<!-- AUTO:PUBLIC-RESEARCH:END -->
 
 ### Contribution activity and streak
 
