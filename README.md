@@ -96,11 +96,49 @@ My GitHub activity, language distribution and repository rankings are generated 
 [![GitHub overview: contributions, stars and followers](./profile/overview.dark.png)](https://github.com/teambugbusters00)
 
 <!-- AUTO:PUBLIC-ACTIVITY:START -->
-The first public activity snapshot will appear after a successful GitHub Actions refresh.
+**Last successful refresh:** 02 Jan 2027 (IST) · scheduled every day at 00:00 IST.
+
+**2,224** all-time GitHub contributions · **31** earned stars · **15** followers
+
+Counts follow the GitHub-generated overview, not a fabricated score or an open-source-only count.
+
+#### Latest public engineering activity
+
+Only recent public GitHub events are shown. Source: [GitHub profile](https://github.com/teambugbusters00). Private, sensitive and profile-maintenance repositories are excluded. GitHub's event feed may lag.
+
+| Date (IST) | Public repository | Activity |
+| :--- | :--- | :--- |
+| 31 Dec 2026, 02:19 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 3d3b26b](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/3d3b26b90c06e4fbbfe00c67dad2fa450475dd0a) |
+| 31 Dec 2026, 02:17 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit a589732](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/a589732f288e432065160664a1cbcab5d89503d9) |
+| 31 Dec 2026, 02:15 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit f8a05e8](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/f8a05e8f22cd0928e1ab4ef0f0340b80f76580e9) |
+| 31 Dec 2026, 02:12 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 62628f7](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/62628f7e003f1d35239948d0fdd0e88b88a6a71a) |
+| 31 Dec 2026, 02:10 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 2cd7fd0](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/2cd7fd070281a39e87ea7eeb6c623ceca91a1cd6) |
+| 31 Dec 2026, 02:09 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 5b216ad](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/5b216ad3dcfc91fa3f640f687ddd7bac9c5314be) |
+| 31 Dec 2026, 01:52 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 67a3906](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/67a39065cc0e91ec5db71cfff9558c6d67ea073d) |
+| 31 Dec 2026, 00:01 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit bf75248](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/bf7524844c45db9a1221f893b964b85c9201c0c8) |
+| 30 Dec 2026, 23:51 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 27cddf1](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/27cddf121d46dd99d9eb4aa877b7de19f69aff0b) |
+| 30 Dec 2026, 23:50 | [teambugbusters00/Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | [Pushed commit 8847915](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-/commit/8847915acc9e93790cd7efd9e92777afadf30fc2) |
 <!-- AUTO:PUBLIC-ACTIVITY:END -->
 
 <!-- AUTO:PUBLIC-RESEARCH:START -->
-The first automated public research discovery will appear after a successful refresh.
+#### Recent public research repositories
+
+Automatically discovered from published repository metadata and a bounded scan of recent public READMEs with concrete research methods and evaluation signals. Existing manually verified research results above are preserved; new benchmark claims are not inferred.
+
+No manual tagging is required. The optional `research-portfolio` topic provides an additional signal.
+
+| Most recent push (IST) | Public project | Research metadata |
+| :--- | :--- | :--- |
+| 31 Dec 2026 | [Shramii-Voice-AI-Agent-](https://github.com/teambugbusters00/Shramii-Voice-AI-Agent-) | Shramii-Voice-AI-Agent |
+| 30 Dec 2026 | [LedgerLens-Benchmark-Data](https://github.com/teambugbusters00/LedgerLens-Benchmark-Data) | An open-source benchmark for evaluating reliable financial document AI systems with reproducible datasets, evaluation scripts, and... |
+| 30 Dec 2026 | [po-stateguard](https://github.com/teambugbusters00/po-stateguard) | Version-aware procurement confirmation guard with replay evaluation, atomic simulated commits and audit traces. |
+| 29 Dec 2026 | [Tensor-grade-ml-eval](https://github.com/teambugbusters00/Tensor-grade-ml-eval) | independent research work benchmark for ml code evaluation compareing basic and randomized and property based test to catch flawed ml... |
+| 29 Dec 2026 | [IIT-K-EXPLORAATION-LAB-ASSINMENT-](https://github.com/teambugbusters00/IIT-K-EXPLORAATION-LAB-ASSINMENT-) | IIT K LAB ASSIGNMENT |
+| 28 Dec 2026 | [kARA-AI](https://github.com/teambugbusters00/kARA-AI) | README: kARA AI is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any model: OpenAI,... |
+| 23 Dec 2026 | [veseel-vison-internship-project-repo](https://github.com/teambugbusters00/veseel-vison-internship-project-repo) | Curated research |
+| 22 Dec 2026 | [state-aware-agent-reliability-harness](https://github.com/teambugbusters00/state-aware-agent-reliability-harness) | Independent research prototype: frozen-state replay, typed tool validation, bounded retries and failure-taxonomy benchmarking for... |
+| 22 Dec 2026 | [lms-code-quality-and-query-triage](https://github.com/teambugbusters00/lms-code-quality-and-query-triage) | Personal ML project: code-quality prediction and confidence-aware student query triage, with reproducible evaluations and FastAPI. |
+| 21 Dec 2026 | [voice-cart-check](https://github.com/teambugbusters00/voice-cart-check) | A voice shopping demo that checks spoken budgets, sizes, and exclusions before building a cart. No payments. |
 <!-- AUTO:PUBLIC-RESEARCH:END -->
 
 ### Contribution activity and streak
