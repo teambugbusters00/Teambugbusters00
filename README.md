@@ -1,9 +1,9 @@
 # Vijay Ramdev | AI/ML Research & Software Engineering
 
-![Vijay Ramdev — GitHub profile](./assets/hero.png)
+![Vijay Ramdev — GitHub profile](./assets/hero-current.png)
 
 <p align="center">
-  <img src="./assets/profile-framed.png" alt="Vijay Ramdev" width="260" />
+  <img src="./assets/profile-framed-current.png" alt="Vijay Ramdev" width="260" />
 </p>
 
 <p align="center"><b>Applied AI &amp; ML Research · Software Engineering</b><br/>Founder, <a href="https://klyrolabs.in">KLYRO Labs</a> · <a href="https://teambugbusters00.github.io/"><b>Research Portfolio ↗</b></a></p>

@@ -72,6 +72,9 @@ jobs:
             rsvg-convert -f png -o "${f%.svg}.png" "$f"
           done
           rsvg-convert -f png -o assets/profile-framed.png assets/profile-framed.svg
+          # Keep the live README image URLs separate from cached legacy images.
+          cp assets/hero.png assets/hero-current.png
+          cp assets/profile-framed.png assets/profile-framed-current.png
           if command -v magick >/dev/null; then
             magick assets/profile.jpg -auto-orient -resize '640x640>' -strip -quality 87 assets/profile-web.jpg
           else
@@ -112,7 +115,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/ assets/hero.png assets/about-life.png assets/stack.png assets/id-dashboard.png assets/connect.png assets/profile-web.jpg assets/profile-framed.png
+          git add profile/ assets/hero.png assets/about-life.png assets/stack.png assets/id-dashboard.png assets/connect.png assets/profile-web.jpg assets/profile-framed.png assets/hero-current.png assets/profile-framed-current.png
           if git diff --cached --quiet; then
             echo "No profile asset changes."
           else
