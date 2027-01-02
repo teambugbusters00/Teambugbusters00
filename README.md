@@ -98,7 +98,7 @@ My GitHub activity, language distribution and repository rankings are generated 
 <!-- AUTO:PUBLIC-ACTIVITY:START -->
 **Last successful refresh:** 02 Jan 2027 (IST) · scheduled every day at 00:00 IST.
 
-**2,224** all-time GitHub contributions · **31** earned stars · **15** followers
+**2,225** all-time GitHub contributions · **31** earned stars · **15** followers
 
 Counts follow the GitHub-generated overview, not a fabricated score or an open-source-only count.
 
@@ -138,6 +138,7 @@ No manual tagging is required. The optional `research-portfolio` topic provides 
 | 22 Dec 2026 | [state-aware-agent-reliability-harness](https://github.com/teambugbusters00/state-aware-agent-reliability-harness) | Independent research prototype: frozen-state replay, typed tool validation, bounded retries and failure-taxonomy benchmarking for... |
 | 22 Dec 2026 | [lms-code-quality-and-query-triage](https://github.com/teambugbusters00/lms-code-quality-and-query-triage) | Personal ML project: code-quality prediction and confidence-aware student query triage, with reproducible evaluations and FastAPI. |
 | 21 Dec 2026 | [voice-cart-check](https://github.com/teambugbusters00/voice-cart-check) | A voice shopping demo that checks spoken budgets, sizes, and exclusions before building a cart. No payments. |
+| 21 Dec 2026 | [support-policy-guard-](https://github.com/teambugbusters00/support-policy-guard-) | a light waight safety layer for support bot goundeed answer for approved policy with human approvel for se Sensitive actions |
 <!-- AUTO:PUBLIC-RESEARCH:END -->
 
 ### Contribution activity and streak
